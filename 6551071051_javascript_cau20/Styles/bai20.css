@@ -1,0 +1,70 @@
+body {
+  font-family: sans-serif;
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.slider {
+  position: relative;
+  width: 900px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.slide-track {
+  display: flex;
+  transition: transform 0.5s ease;
+}
+
+.slide {
+  min-width: 180px;
+  margin: 0 5px;
+}
+
+.slide img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.arrow {
+  background: rgba(255,165,0,0.95);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 22px;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: 0.2s;
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+}
+
+.arrow:hover {
+  background: rgba(255,140,0,1);
+}
+
+.arrow.prev {
+  left: 8px;
+}
+
+.arrow.next {
+  right: 8px;
+}
+
+
+.slide {
+  min-width: 176px;
+  margin: 0 4px;
+}
+
+
+.slide-track {
+  padding: 10px 40px; 
+}
